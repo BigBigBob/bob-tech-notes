@@ -53,3 +53,19 @@ Notes on containers, image builds, storage, networking, Docker Compose, and deli
 </div>
 
 </div>
+
+### AI Engineering
+
+<div class="blog-cards" markdown="1">
+
+<div class="blog-card" markdown="1">
+
+#### [DeepSeek Harness](../ai/deepseek-harness/README.md)
+
+Notes on DeepSeek Harness plugin development, tool registration, configuration reloads, services, and LLM adapters.
+
+[Getting Started with DeepSeek Harness Plugins](../ai/deepseek-harness/plugin-introduction.md)
+
+</div>
+
+</div>

@@ -53,3 +53,19 @@ Docker 容器基础、镜像构建、存储、网络、Compose 与交付。
 </div>
 
 </div>
+
+### AI 工程
+
+<div class="blog-cards" markdown="1">
+
+<div class="blog-card" markdown="1">
+
+#### [DeepSeek Harness](../ai/deepseek-harness/README.md)
+
+DeepSeek Harness 插件开发、工具注册、配置热重载、服务与 LLM 适配器。
+
+[DSH 插件入门](../ai/deepseek-harness/DSH插件入门.md)
+
+</div>
+
+</div>

@@ -20,6 +20,9 @@ nav = [
     { "DevOps" = [
       { "Docker" = ["devops/docker/README.md", { "Docker 基础知识" = "devops/docker/Docker基础知识.md" }] },
     ] },
+    { "AI 工程" = [
+      { "DeepSeek Harness" = ["ai/deepseek-harness/README.md", { "DSH 插件入门" = "ai/deepseek-harness/DSH插件入门.md" }] },
+    ] },
   ] },
 ]
 

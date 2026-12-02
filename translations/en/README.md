@@ -53,6 +53,14 @@ value = true;
 
 </div>
 
+<div class="blog-topic-group" markdown="1">
+
+### AI Engineering
+
+- [DeepSeek Harness](ai/deepseek-harness/README.md)
+
+</div>
+
 </div>
 
 </div>
