@@ -18,6 +18,7 @@
 | 前端开发 | [TypeScript](./docs/frontend/typescript/README.md) | [TypeScript 基础知识](./docs/frontend/typescript/TypeScript基础知识.md) | 整理语言入门、类型推断与结构类型系统、JavaScript 模块、编译工具及 Handbook 常用类型。 |
 | DevOps | [Docker](./docs/devops/docker/README.md) | [Docker 基础知识](./docs/devops/docker/Docker基础知识.md) | 从核心概念、安装和常用命令，逐步讲到数据持久化、镜像构建、网络、Compose 与离线交付。 |
 | AI 工程 | [DeepSeek Harness](./docs/ai/deepseek-harness/README.md) | [DSH 插件入门](./docs/ai/deepseek-harness/DSH插件入门.md) | 从第一个 TypeScript 插件开始，介绍工具注册、配置热重载、打包、生命周期、服务、事件与 LLM 适配器。 |
+| AI 工程 | [DeepSeek Harness](./docs/ai/deepseek-harness/README.md) | [tool-todo 插件源码分析](./docs/ai/deepseek-harness/DSH-tool-todo插件.md) | 沿着一次 `todo_write` 调用，了解待办投影、会话日志和提醒机制。 |
 
 
 

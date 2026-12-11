@@ -11,6 +11,7 @@
   "docker-basics": ["devops/docker/Docker%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86/", "devops/docker/basics/"],
   "deepseek-harness": ["ai/deepseek-harness/", "ai/deepseek-harness/"],
   "dsh-plugin-introduction": ["ai/deepseek-harness/DSH%E6%8F%92%E4%BB%B6%E5%85%A5%E9%97%A8/", "ai/deepseek-harness/plugin-introduction/"],
+  "dsh-tool-todo": ["ai/deepseek-harness/DSH-tool-todo%E6%8F%92%E4%BB%B6/", "ai/deepseek-harness/tool-todo/"],
 } %}
 {% set paths = translations[page.meta.translation_id] if page.meta and page.meta.translation_id in translations else none %}
 {% set locales = [
@@ -19,6 +20,11 @@
   ("zh-Hant", "zh-Hant", "繁體中文", "zh-hant/"),
 ] %}
 {% set labels = {"zh": "语言", "en": "Language", "zh-Hant": "語言"} %}
+{% set sidebar_labels = {
+  "zh": {"primary": ["收起文章列表", "展开文章列表"], "secondary": ["收起目录", "展开目录"]},
+  "en": {"primary": ["Hide article list", "Show article list"], "secondary": ["Hide contents", "Show contents"]},
+  "zh-Hant": {"primary": ["收起文章列表", "展開文章列表"], "secondary": ["收起目錄", "展開目錄"]},
+}[config.theme.language] %}
 {% set site_url = "https://shianpages.com/" %}
 
 {% block extrahead %}
@@ -45,4 +51,10 @@
     </nav>
   {% endif %}
   {{ super() }}
+  <template id="blog-sidebar-toggles">
+    {% for side in ["primary", "secondary"] %}
+      <button class="blog-sidebar-toggle" type="button" data-blog-sidebar="{{ side }}" data-hide-label="{{ sidebar_labels[side][0] }}" data-show-label="{{ sidebar_labels[side][1] }}"></button>
+    {% endfor %}
+  </template>
+  <script>{% include "blog-sidebars.js" %}</script>
 {% endblock %}

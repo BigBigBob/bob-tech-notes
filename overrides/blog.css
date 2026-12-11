@@ -39,6 +39,10 @@ body:lang(zh-Hant) {
   font-weight: 700;
 }
 
+.blog-sidebar-toggle {
+  display: none;
+}
+
 .md-tabs {
   color: var(--blog-muted);
   background-color: var(--blog-paper);
@@ -421,8 +425,73 @@ body:lang(zh-Hant) {
 }
 
 @media (min-width: 76.25em) {
+  .md-sidebar:has(> .blog-sidebar-toggle) {
+    padding-block-start: 1.55rem;
+  }
+
+  .md-sidebar > .blog-sidebar-toggle {
+    position: absolute;
+    z-index: 1;
+    inset-block-start: 0;
+    display: grid;
+    place-items: center;
+    inline-size: 1.3rem;
+    block-size: 1.3rem;
+    color: var(--blog-muted);
+    background-color: var(--blog-paper);
+    border: 1px solid var(--blog-line);
+    border-radius: 0.25rem;
+    cursor: pointer;
+  }
+
+  .md-sidebar--primary > .blog-sidebar-toggle {
+    inset-inline-start: 0.15rem;
+  }
+
+  .md-sidebar--secondary > .blog-sidebar-toggle {
+    inset-inline-end: 0.15rem;
+  }
+
+  .blog-sidebar-toggle::before {
+    inline-size: 0.34rem;
+    block-size: 0.34rem;
+    border-inline-end: 2px solid currentColor;
+    border-block-end: 2px solid currentColor;
+    transform: rotate(-45deg);
+    content: "";
+  }
+
+  .md-sidebar--primary > .blog-sidebar-toggle[aria-expanded="true"]::before,
+  .md-sidebar--secondary > .blog-sidebar-toggle[aria-expanded="false"]::before {
+    transform: rotate(135deg);
+  }
+
+  .blog-sidebar-toggle:is(:hover, [aria-expanded="false"]) {
+    color: var(--blog-blue);
+    background-color: var(--blog-tint);
+  }
+
+  .blog-sidebar-toggle:focus-visible {
+    outline: 2px solid var(--blog-blue);
+    outline-offset: 2px;
+  }
+
   .md-main__inner:has(.blog-home) > .md-sidebar--primary {
     display: none;
+  }
+
+  .md-main__inner[data-blog-hide-primary] > .md-sidebar--primary,
+  .md-main__inner[data-blog-hide-secondary] > .md-sidebar--secondary {
+    inline-size: 1.6rem;
+  }
+
+  .md-main__inner[data-blog-hide-primary] > .md-sidebar--primary > .md-sidebar__scrollwrap,
+  .md-main__inner[data-blog-hide-secondary] > .md-sidebar--secondary > .md-sidebar__scrollwrap {
+    display: none;
+  }
+
+  .md-main__inner.md-grid:is([data-blog-hide-primary], [data-blog-hide-secondary]) > .md-content > .md-content__inner {
+    max-width: none;
   }
 }
 

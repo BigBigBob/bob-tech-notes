@@ -21,7 +21,7 @@ nav = [
       { "Docker" = ["devops/docker/README.md", { "Docker Fundamentals" = "devops/docker/basics.md" }] },
     ] },
     { "AI Engineering" = [
-      { "DeepSeek Harness" = ["ai/deepseek-harness/README.md", { "Getting Started with DeepSeek Harness Plugins" = "ai/deepseek-harness/plugin-introduction.md" }] },
+      { "DeepSeek Harness" = ["ai/deepseek-harness/README.md", { "Getting Started with DeepSeek Harness Plugins" = "ai/deepseek-harness/plugin-introduction.md" }, { "tool-todo Source Walkthrough" = "ai/deepseek-harness/tool-todo.md" }] },
     ] },
   ] },
 ]

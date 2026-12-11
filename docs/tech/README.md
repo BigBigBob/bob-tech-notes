@@ -66,6 +66,8 @@ DeepSeek Harness 插件开发、工具注册、配置热重载、服务与 LLM �
 
 [DSH 插件入门](../ai/deepseek-harness/DSH插件入门.md)
 
+[tool-todo 插件源码分析](../ai/deepseek-harness/DSH-tool-todo插件.md)
+
 </div>
 
 </div>

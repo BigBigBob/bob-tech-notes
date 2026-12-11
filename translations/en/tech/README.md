@@ -66,6 +66,8 @@ Notes on DeepSeek Harness plugin development, tool registration, configuration r
 
 [Getting Started with DeepSeek Harness Plugins](../ai/deepseek-harness/plugin-introduction.md)
 
+[tool-todo Source Walkthrough](../ai/deepseek-harness/tool-todo.md)
+
 </div>
 
 </div>

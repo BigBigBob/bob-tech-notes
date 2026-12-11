@@ -21,7 +21,7 @@ nav = [
       { "Docker" = ["devops/docker/README.md", { "Docker 基礎知識" = "devops/docker/basics.md" }] },
     ] },
     { "AI 工程" = [
-      { "DeepSeek Harness" = ["ai/deepseek-harness/README.md", { "DSH 外掛入門" = "ai/deepseek-harness/plugin-introduction.md" }] },
+      { "DeepSeek Harness" = ["ai/deepseek-harness/README.md", { "DSH 外掛入門" = "ai/deepseek-harness/plugin-introduction.md" }, { "tool-todo 外掛原始碼分析" = "ai/deepseek-harness/tool-todo.md" }] },
     ] },
   ] },
 ]

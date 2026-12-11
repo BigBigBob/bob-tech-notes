@@ -66,6 +66,8 @@ DeepSeek Harness 外掛開發、工具註冊、設定熱重載、服務與 LLM �
 
 [DSH 外掛入門](../ai/deepseek-harness/plugin-introduction.md)
 
+[tool-todo 外掛原始碼分析](../ai/deepseek-harness/tool-todo.md)
+
 </div>
 
 </div>
